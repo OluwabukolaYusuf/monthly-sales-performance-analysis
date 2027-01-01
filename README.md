@@ -1,4 +1,6 @@
-# Monthly Sales Performance Analysis Using Python
+## Author
+Bukola Gold (Rashidat Oluwabukola Yusuf)
+Aspiring Data Analyst | Python | Excel | Power BI# Monthly Sales Performance Analysis Using Python
 
 ## Project Overview
 This project analyses six months of sales data (January to June) to understand revenue, expenses, profit and regional performance.
