@@ -35,5 +35,5 @@ Find out what drove June's strong results and what caused April's drop, then app
 - `Monthly_Sales_Dashboard.png`: the charts
 
 ## Author
-Bukola Gold (Rashidat Oluwabukola Yusuf)
+Bukola Gold (Rashidat Oluwabukola Yusuf)\
 Aspiring Data Analyst | Python | Excel | Power BI
